@@ -1,2 +1,10 @@
-# python_calculator
-My first python calculator project
+#  Python Calculator
+
+This is a simple calculator built using Python.
+
+## Features
+- Addition, Subtraction, Multiplication, Division
+- Loop for multiple calculations
+
+## 📸 Output Screenshot
+![Output](output.png)
