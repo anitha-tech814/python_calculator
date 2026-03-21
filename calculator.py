@@ -1,7 +1,25 @@
-num1 = float(input("enter first number: "))
-num2 = float(input("enter second number: "))
-print("Addition:", num1 + num2)
-print("subtraction:", num1 - num2)
-print("multiplication:", num1 * num2)
-print("division:", num1 / num2)
+while True:
+    print("\n--- Simple Calculator ---")
+
+    op = input("Enter operator (+, -, *, /) or 'exit': ")
+
+    if op == "exit":
+        break
+
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
+
+    if op == "+":
+        print("Result:", num1 + num2)
+    elif op == "-":
+        print("Result:", num1 - num2)
+    elif op == "*":
+        print("Result:", num1 * num2)
+    elif op == "/":
+        if num2 != 0:
+            print("Result:", num1 / num2)
+        else:
+            print("Cannot divide by zero")
+    else:
+        print("Invalid operator")
       
