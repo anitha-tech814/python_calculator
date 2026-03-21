@@ -6,5 +6,5 @@ This is a simple calculator built using Python.
 - Addition, Subtraction, Multiplication, Division
 - Loop for multiple calculations
 
-## 📸 Output Screenshot
-![Output](output.png)
+##  Output Screenshot
+![Output](cal output.png)
