@@ -7,5 +7,5 @@ This is a simple calculator built using Python.
 - Loop for multiple calculations
 
 ## output screenshot
-cal output.png
+ ![output] (cal_output.png)
 
